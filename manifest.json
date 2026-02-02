@@ -1,0 +1,9 @@
+{
+  "short_name": "Base44 App",
+  "name": "Aplicación Creada con Base44",
+  "icons":,
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
